@@ -1,0 +1,17 @@
+﻿FINAL RESULT:
+
+
+1. L1 Distance:  1438.37
+Average: 0.958913
+
+
+2. Parameter values:
+θ = 0.529125 radians (30.3166°)
+M = 0.029690
+X = 55.488255
+
+
+3. The Final Equation in Latex Form: 
+
+
+\left(t*\cos(0.529125)-e^{0.029690\left|t\right|}\cdot\sin(0.3t)\sin(0.529125)\ +55.488255,42+\ t*\sin(0.529125)+e^{0.029690\left|t\right|}\cdot\sin(0.3t)\cos(0.529125)\right)
